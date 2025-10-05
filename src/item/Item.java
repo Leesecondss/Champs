@@ -6,35 +6,38 @@ import equipamento.Cajado;
 import equipamento.Espada;
 public class Item {
     private String nome;
-    private int atkAdicional;
-    private int defAdicional;
+    private int ataqueItem;
+    private int defesaItem;
 
-    public Item(String nome, int atkAdicional, int defAdicional) {
+    public Item(String nome, int ataqueItem, int defesaItem) {
         this.nome = nome;
-        this.atkAdicional = atkAdicional;
-        this.defAdicional = defAdicional;
+        this.ataqueItem = ataqueItem;
+        this.defesaItem = defesaItem;
     }
 
     public void ExibirItem() {
         System.out.println("\n=== items.Item Criado ===");
-        System.out.println("Nome: " + this.nome);
-        System.out.println("Ataque: " + this.atkAdicional + " || Defesa: " + this.defAdicional);
+        System.out.println("Nome: " + nome);
+        System.out.println("Ataque: " + ataqueItem + " || Defesa: " + defesaItem);
         System.out.println("========================");
     }
     public String getNome() {
         return this.nome;
+        }
+    public void setNome(String nome){
+        this.nome= nome;
     }
     public int getAtk() {
-        return this.atkAdicional;
+        return this.ataqueItem;
     }
 
     public int getDef() {
-        return this.defAdicional;
+        return this.defesaItem;
     }
     public void equiparItem(Personagem champ) {
-        champ.setAtk(champ.getAtk() + this.atkAdicional);
-        champ.setDef(champ.getDef() + this.defAdicional);
-        System.out.println(champ.getNome() + "equipou" + this.nome + "(+" + this.atkAdicional + "," + this.defAdicional + ")");
+        champ.setAtk(champ.getAtk() + this.ataqueItem);
+        champ.setDef(champ.getDef() + this.defesaItem);
+        System.out.println(champ.getNome() + "equipou" + this.nome + "(+" + this.ataqueItem + "," + this.defesaItem + ")");
 
     }
 
