@@ -11,10 +11,10 @@ public class Guerreiro {
 
         System.out.println("\n=== ITEM EQUIPADO ===");
         System.out.println("Nome: " + espada.getNome());
-        System.out.println("Ataque: " + espada.getAtk() + " || DEF: " + espada.getDef());
+        System.out.println("Ataque: " + espada.getAtaqueItem() + " || DEF: " + espada.getDefesaItem());
         System.out.println("========================");
-        int AtkTotal = espada.getAtk() + guerreiro.getAtk();
-        int DefTotal = espada.getDef() + guerreiro.getDef();
+        int AtkTotal = espada.getAtaqueItem() + guerreiro.getAtk();
+        int DefTotal = espada.getDefesaItem() + guerreiro.getDef();
         System.out.println("\n=== STATUS TOTAL ===");
         System.out.println("Ataque: " + AtkTotal + " || DEF: " + DefTotal);
         System.out.println("========================");

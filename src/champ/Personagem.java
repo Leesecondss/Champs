@@ -1,4 +1,7 @@
 package champ;
+
+import item.Item;
+
 public class Personagem {
     private String nome;
     private int atk;
@@ -11,7 +14,6 @@ public class Personagem {
         this.atk = atk;
         this.def = def;
     }
-
     public void exibirPersonagem() {
         System.out.println("\n=== PERSONAGEM CRIADO ===");
         System.out.println("Nome: " + nome);
@@ -19,7 +21,6 @@ public class Personagem {
         System.out.println("Ataque: " + atk + " || DEF: " + def);
         System.out.println("========================");
     }
-
     public String getNome() {
         return nome;
     }

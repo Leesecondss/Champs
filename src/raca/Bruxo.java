@@ -9,10 +9,10 @@ public class Bruxo {
         bruxo.exibirPersonagem();
         System.out.println("\n=== ITEM EQUIPADO ===");
         System.out.println("Nome: " + cajado.getNome());
-        System.out.println("Ataque: " + cajado.getAtk() + " || DEF: " + cajado.getDef());
+        System.out.println("Ataque: " + cajado.getAtaqueItem() + " || DEF: " + cajado.getDefesaItem());
         System.out.println("========================");
-        int AtkTotal = bruxo.getAtk() + cajado.getAtk();
-        int DefTotal = bruxo.getDef() + cajado.getDef();
+        int AtkTotal = bruxo.getAtk() + cajado.getAtaqueItem();
+        int DefTotal = bruxo.getDef() + cajado.getDefesaItem();
         System.out.println("\n=== STATUS TOTAL ===");
         System.out.println("Ataque: " + AtkTotal + " || DEF: " + DefTotal);
         System.out.println("========================");

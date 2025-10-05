@@ -1,7 +1,7 @@
 package item;
 import champ.Personagem;
 import raca.Bruxo;
-import  raca.Guerreiro;
+import raca.Guerreiro;
 import equipamento.Cajado;
 import equipamento.Espada;
 public class Item {
@@ -27,17 +27,17 @@ public class Item {
     public void setNome(String nome){
         this.nome= nome;
     }
-    public int getAtk() {
+    public int getAtaqueItem() {
         return this.ataqueItem;
     }
 
-    public int getDef() {
+    public int getDefesaItem() {
         return this.defesaItem;
     }
     public void equiparItem(Personagem champ) {
-        champ.setAtk(champ.getAtk() + this.ataqueItem);
-        champ.setDef(champ.getDef() + this.defesaItem);
-        System.out.println(champ.getNome() + "equipou" + this.nome + "(+" + this.ataqueItem + "," + this.defesaItem + ")");
+        champ.setAtk(champ.getAtk() + ataqueItem);
+        champ.setDef(champ.getDef() + defesaItem);
+        System.out.println(champ.getNome() + "equipou" + nome + "(+" + ataqueItem + "," + defesaItem + ")");
 
     }
 
